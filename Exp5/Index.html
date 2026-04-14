@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Raj - NCC Portfolio</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Georgia, serif; background: #0d1b2a; color: #fff; }
+
+nav {
+background: #0d1b2a;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 16px 50px;
+border-bottom: 2px solid #f5c518;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+nav .logo { color: #f5c518; font-size: 1.3rem; font-weight: bold; letter-spacing: 2px; }
+nav ul { list-style: none; display: flex; gap: 28px; }
+nav ul li a { color: #fff; text-decoration: none; font-size: 0.9rem; letter-spacing: 1px; }
+nav ul li a:hover { color: #f5c518; }
+
+.hero {
+display: grid;
+grid-template-columns: 1fr 1fr;
+padding: 55px 50px;
+gap: 40px;
+align-items: center;
+}
+.hero-img {
+height: 350px;
+background: transparent;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.hero-img img {
+width: 300px;
+height: 300px;
+object-fit: cover;
+object-position: center 20%;
+border-radius: 50%;
+border: 4px solid #f5c518;
+box-shadow: 0 0 25px rgba(245, 197, 24, 0.3);
+}
+.hero-text h1 { font-size: 3rem; color: #f5c518; text-transform: lowercase; letter-spacing: 2px; margin-bottom: 8px; }
+.hero-text h2 { color: #aaa; font-weight: normal; font-size: 1rem; margin-bottom: 18px; letter-spacing: 1px; }
+.hero-text p { color: #ccc; line-height: 1.8; font-size: 0.93rem; margin-bottom: 22px; }
+.badge { background: #f5c518; color: #0d1b2a; padding: 6px 18px; font-weight: bold; font-size: 0.82rem; letter-spacing: 2px; text-transform: uppercase; }
+
+.about { padding: 50px; background: #111f2e; }
+.sec-title { font-size: 1.9rem; color: #f5c518; letter-spacing: 2px; text-transform: lowercase; margin-bottom: 6px; }
+.sec-sub { color: #888; font-size: 0.88rem; margin-bottom: 20px; letter-spacing: 1px; }
+.about p { color: #ccc; line-height: 1.85; font-size: 0.93rem; max-width: 720px; }
+.btn { display: inline-block; margin-top: 20px; background: #f5c518; color: #0d1b2a; padding: 9px 26px; font-weight: bold; font-size: 0.82rem; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; }
+
+.achievements { padding: 50px; background: #0d1b2a; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 25px; }
+.card { background: #1a2e42; border-left: 4px solid #f5c518; padding: 22px 18px; }
+.card h3 { color: #f5c518; font-size: 0.95rem; margin-bottom: 9px; letter-spacing: 1px; }
+.card p { color: #aaa; font-size: 0.85rem; line-height: 1.7; }
+
+.camp { padding: 50px; background: #f5c518; color: #0d1b2a; }
+.camp .sec-title { color: #0d1b2a; }
+.camp .sec-sub { color: #444; }
+.camp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 22px; }
+.camp-info p { font-size: 0.92rem; line-height: 1.8; color: #222; }
+.detail { background: #0d1b2a; color: #f5c518; padding: 12px 16px; font-size: 0.85rem; font-weight: bold; letter-spacing: 1px; margin-bottom: 10px; }
+
+.contact { padding: 50px; background: #111f2e; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+.contact input, .contact textarea { width: 100%; background: transparent; border: none; border-bottom: 1px solid #444; padding: 11px 0; color: #fff; font-size: 0.88rem; margin-bottom: 18px; outline: none; font-family: Georgia, serif; }
+.contact input::placeholder, .contact textarea::placeholder { color: #666; }
+.contact textarea { resize: none; height: 75px; }
+.contact button { background: #f5c518; color: #0d1b2a; border: none; padding: 9px 26px; font-weight: bold; font-size: 0.82rem; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; }
+.contact-right h2 { font-size: 1.9rem; color: #f5c518; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 22px; }
+.contact-right p { color: #aaa; font-size: 0.9rem; margin-bottom: 10px; }
+
+footer { background: #0d1b2a; text-align: center; padding: 16px; color: #555; font-size: 0.8rem; border-top: 1px solid #1e3a52; }
+
+@media (max-width: 768px) {
+nav { padding: 14px 20px; flex-direction: column; gap: 10px; }
+nav ul { gap: 14px; flex-wrap: wrap; justify-content: center; }
+.hero { grid-template-columns: 1fr; padding: 30px 20px; }
+.hero-text h1 { font-size: 2.2rem; }
+.about, .achievements, .camp { padding: 30px 20px; }
+.cards { grid-template-columns: 1fr; }
+.camp-grid { grid-template-columns: 1fr; }
+.contact { grid-template-columns: 1fr; padding: 30px 20px; }
+}
+
+@media (max-width: 480px) {
+.hero-text h1 { font-size: 1.8rem; }
+.sec-title { font-size: 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">NCC &#9733; CADET</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#camp">Camp</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-img">
+<img src="C:\Users\mrdev\Pictures\Aditya\Aditya_Ncc.jpeg" style="width:100%; height:100%; object-fit:cover;">
+</div>
+<div class="hero-text">
+<h1>Aditya Raj</h1>
+<h2>NCC Cadet &nbsp;|&nbsp; Sergeant Rank &nbsp;|&nbsp; 3rd Year</h2>
+<p>A dedicated NCC cadet with Sergeant rank pursuing a third year degree in Cyber Security at Marwadi Chandarana University. Disciplined, focused, and passionate about leadership and nation building.</p>
+<span class="badge">&#9733; Sergeant &nbsp; NCC</span>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="sec-title">about me</div>
+<div class="sec-sub">discipline &bull; dedication &bull; service</div>
+<p>I am Aditya Raj, an NCC cadet holding the rank of Sergeant, currently in my third year of Cyber Security. My NCC journey has shaped my character, built strong discipline, and taught me the value of teamwork and leadership. I actively participate in NCC parades, drills, and social service activities.</p>
+<a href="#contact" class="btn">Get In Touch</a>
+</section>
+
+<section class="achievements" id="achievements">
+<div class="sec-title">achievements</div>
+<div class="sec-sub">milestones in my ncc journey</div>
+<div class="cards">
+<div class="card">
+<h3>&#9733; Sergeant Rank</h3>
+<p>Promoted to Sergeant rank in NCC after demonstrating outstanding leadership, discipline, and commitment during training.</p>
+</div>
+<div class="card">
+<h3>&#9873; CATC Camp</h3>
+<p>Successfully attended the Combined Annual Training Camp, gaining hands-on military training and field exercise experience.</p>
+</div>
+<div class="card">
+<h3>&#9654; 3rd Year Cadet</h3>
+<p>Consistently maintaining high performance in both academics and NCC duties throughout the three year program.</p>
+</div>
+</div>
+</section>
+
+<section class="camp" id="camp">
+<div class="sec-title">catc camp</div>
+<div class="sec-sub">combined annual training camp experience</div>
+<div class="camp-grid">
+<div class="camp-info">
+<p>The CATC is one of the most significant NCC camps where cadets undergo rigorous military training including obstacle courses, weapon training, map reading, first aid, and cultural activities. It was a transformative experience that built lifelong discipline and strong bonds with fellow cadets.</p>
+</div>
+<div>
+<div class="detail">&#9654; Camp Type : CATC</div>
+<div class="detail">&#9654; Rank : Sergeant</div>
+<div class="detail">&#9654; Activities : Drill, Field Training, First Aid</div>
+<div class="detail">&#9654; Year : 3rd Year NCC</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email Address">
+<textarea placeholder="Your Message"></textarea>
+<button>Submit</button>
+</div>
+<div class="contact-right">
+<h2>Contact Us</h2>
+<p>&#9742; 1 (234) 567-891</p>
+<p>&#9742; 1 (234) 987-654</p>
+<p>&#9993; adityaraj@ncc.in</p>
+</div>
+</section>
+
+<footer>
+<p>Aditya Raj &copy; 2024 &nbsp;|&nbsp; NCC Sergeant &nbsp;|&nbsp; 3rd Year &nbsp;|&nbsp; Marwadi Chandarana University</p>
+</footer>
+
+</body>
+</html>
